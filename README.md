@@ -14,7 +14,7 @@
 
 #### 🔭 Latest releases I've contributed to
 
-- [rvben/rumdl](https://github.com/rvben/rumdl) ([v0.3.9](https://github.com/rvben/rumdl/releases/tag/v0.3.9), 1 day ago) - Fast Markdown linter and formatter written in Rust
+- [rvben/rumdl](https://github.com/rvben/rumdl) ([v0.3.10](https://github.com/rvben/rumdl/releases/tag/v0.3.10), today) - Fast Markdown linter and formatter written in Rust
 
 
 #### ✨ Stats
