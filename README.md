@@ -10,11 +10,11 @@
 #### 👩‍💻 Check out what I'm currently working on
 
 - [jankatins/katzien.de](https://github.com/jankatins/katzien.de) - My private homepage (4 months ago)
-- [rvben/rumdl](https://github.com/rvben/rumdl) - Fast Markdown linter and formatter written in Rust (8 months ago)
+- [rvben/rumdl](https://github.com/rvben/rumdl) - Fast Markdown linter and formatter written in Rust (9 months ago)
 
 #### 🔭 Latest releases I've contributed to
 
-- [rvben/rumdl](https://github.com/rvben/rumdl) ([v0.4.4](https://github.com/rvben/rumdl/releases/tag/v0.4.4), 2 days ago) - Fast Markdown linter and formatter written in Rust
+- [rvben/rumdl](https://github.com/rvben/rumdl) ([v0.4.4](https://github.com/rvben/rumdl/releases/tag/v0.4.4), 3 days ago) - Fast Markdown linter and formatter written in Rust
 
 
 #### ✨ Stats
